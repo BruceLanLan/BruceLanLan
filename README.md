@@ -24,6 +24,7 @@
 
 | | 项目 | 一句话 | |
 |:-:|---|---|:-:|
+| ⚖️ | **TUDA** · [数据](https://github.com/BruceLanLan/tuda-evidence) | 把 NAND 网表编译成 256 路并行的 EVM 代码，由 TapeOut 处理器当裁判：改坏的代码 20/20 被罚没，0 次误罚（研究原型，仅本地分叉） | [笔记 ↗](https://x.com/BruceBlue/status/2125973442424156555) |
 | 🪰 | **[c3s-reflex-circuits](https://github.com/BruceLanLan/c3s-reflex-circuits)** | 果蝇逃逸反射编成 **173 个 NAND 门**，8,388,608 种输入全部核对，可在 BNB 链上回放 | [demo ↗](https://brucelanlan.github.io/c3s-reflex-circuits/demo/) |
 | 🧾 | **[tapeapi](https://github.com/BruceLanLan/tapeapi)** | 每次 AI 调用一张签名回执，陌生人也能核验；TAP-11 已作为草案合并 | [playground ↗](https://tapeapi.fun/playground/) |
 | 🧊 | **[gatecraft](https://github.com/BruceLanLan/gatecraft)** | 把模型反复做的小决定冻结成门电路：每个输入都证明过，零依赖导出 | [try ↗](https://gatecraft.fun) |
@@ -38,13 +39,13 @@
 
 ### ✍️ 最近在写 · Writing
 
+- [RSI：当 AI 开始研究如何改进自己](https://x.com/BruceBlue/status/2127687699431596427) · 12-01
+- [TUDA（一）：自己的编译器、20 个包上分叉，以及让处理器当裁判](https://x.com/BruceBlue/status/2125973442424156555) · 11-26
+- [链上 CUDA：从一颗电路，到一套开放计算工具链](https://x.com/BruceBlue/status/2123088619858797036) · 11-19
 - [币安热钱包事件：签名有效，不等于授权有效](https://x.com/BruceBlue/status/2116078511123505295) · 10-30
-- [TAP · Agent Universe：我怎么给 agent 设计三份 TapeOut 提案](https://x.com/BruceBlue/status/2113862289103507606) · 10-24
-- [不只是基金会：让 Builder Culture 成为 TapeOut 的长期力量](https://x.com/BruceBlue/status/2113531131593412696) · 10-23
-- [当经验可以被烧成电路｜逻辑门神经网络与 Tapeout 的下一条路](https://x.com/BruceBlue/status/2098315194145657149) · 09-11
 - [当 Token 开始变成晶体管：我为什么认真看 Tapeout](https://x.com/BruceBlue/status/2089205423798911412) · 08-17
 
-<sub>41 篇长文都在 [X 文章页](https://x.com/BruceBlue/articles)。</sub>
+<sub>106 篇长文都在 [X 文章页](https://x.com/BruceBlue/articles)。</sub>
 
 ---
 
