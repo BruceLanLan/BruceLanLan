@@ -24,9 +24,10 @@
 
 | | 项目 | 一句话 | |
 |:-:|---|---|:-:|
-| ⚖️ | **TUDA** · [数据](https://github.com/BruceLanLan/tuda-evidence) | 把 NAND 网表编译成 256 路并行的 EVM 代码，由 TapeOut 处理器当裁判：改坏的代码 20/20 被罚没，0 次误罚（研究原型，仅本地分叉） | [笔记 ↗](https://x.com/BruceBlue/status/2125973442424156555) |
+| ⚖️ | **TUDA** · [数据](https://github.com/BruceLanLan/tuda-evidence) | 把 NAND 网表编译成 256 路并行的 EVM 代码，由 TapeOut 处理器当裁判：改坏的代码 20/20 被罚没，0 次误罚；（二）让一段 C 程序跑在 3,979 门的 CPU 上（研究原型，仅本地分叉） | [笔记 ↗](https://x.com/BruceBlue/status/2125973442424156555) |
+| 🛡️ | **抗量子账户** · [数据](https://github.com/BruceLanLan/tapeout-pq-evidence) | 不等底层升级：只认哈希签名（WOTS+C）的账户经原样的 TapeOut 处理器流片，18 种攻击全部被挡住（研究原型，仅本地分叉） | [笔记 ↗](https://x.com/BruceBlue/status/2128758000479502597) |
 | 🪰 | **[c3s-reflex-circuits](https://github.com/BruceLanLan/c3s-reflex-circuits)** | 果蝇逃逸反射编成 **173 个 NAND 门**，8,388,608 种输入全部核对，可在 BNB 链上回放 | [demo ↗](https://brucelanlan.github.io/c3s-reflex-circuits/demo/) |
-| 🧾 | **[tapeapi](https://github.com/BruceLanLan/tapeapi)** | 每次 AI 调用一张签名回执，陌生人也能核验；TAP-11 已作为草案合并 | [playground ↗](https://tapeapi.fun/playground/) |
+| 🧾 | **[tapeapi](https://github.com/BruceLanLan/tapeapi)** | 每次 AI 调用一张签名回执，陌生人也能核验；4.0：先核验，再付钱 | [playground ↗](https://tapeapi.fun/playground/) |
 | 🧊 | **[gatecraft](https://github.com/BruceLanLan/gatecraft)** | 把模型反复做的小决定冻结成门电路：每个输入都证明过，零依赖导出 | [try ↗](https://gatecraft.fun) |
 | 🎴 | **[TAP-721](https://github.com/BruceLanLan/TAP-721)** | 会运行的 NFT：每个代币绑定一张可验证的链上电路（草案） | [PR #67 ↗](https://github.com/TapeOutProtocol/TAPs/pull/67) |
 | 🧬 | **[life-tapeout](https://github.com/BruceLanLan/life-tapeout)** | 生命游戏，做成链上电路，也做成 SKY130 真芯片设计 | [demo ↗](https://brucelanlan.github.io/life-tapeout/) |
@@ -39,13 +40,13 @@
 
 ### ✍️ 最近在写 · Writing
 
+- [在寒冬里流片：TapeOut 的星星之火](https://x.com/BruceBlue/status/2130005577652957685) · 12-08
+- [如果量子计算机真的来了，TapeOut 会怎样？](https://x.com/BruceBlue/status/2128758000479502597) · 12-04
+- [TUDA（二）里程碑：一段 C 程序跑在 TapeOut 电路上](https://x.com/BruceBlue/status/2127929581944659985) · 12-02
 - [RSI：当 AI 开始研究如何改进自己](https://x.com/BruceBlue/status/2127687699431596427) · 12-01
 - [TUDA（一）：自己的编译器、20 个包上分叉，以及让处理器当裁判](https://x.com/BruceBlue/status/2125973442424156555) · 11-26
-- [链上 CUDA：从一颗电路，到一套开放计算工具链](https://x.com/BruceBlue/status/2123088619858797036) · 11-19
-- [币安热钱包事件：签名有效，不等于授权有效](https://x.com/BruceBlue/status/2116078511123505295) · 10-30
-- [当 Token 开始变成晶体管：我为什么认真看 Tapeout](https://x.com/BruceBlue/status/2089205423798911412) · 08-17
 
-<sub>106 篇长文都在 [X 文章页](https://x.com/BruceBlue/articles)。</sub>
+<sub>109 篇长文都在 [X 文章页](https://x.com/BruceBlue/articles)。</sub>
 
 ---
 
